@@ -94,7 +94,8 @@
     }
   },
   "mainEntityOfPage": "https://emilsvetlichnyy.github.io/chart-maker/compare/bar-vs-line/",
-  "dateModified": "2026-08-03"
+  "datePublished": "2026-08-03",
+  "dateModified": "2026-08-15"
 }
   </script>
   <script type="application/ld+json">
@@ -107,7 +108,7 @@
       "name": "Bar or Line?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use bars for discrete category comparison. Use lines when values are ordered—usually over time—and you care about direction and rate of change."
+        "text": "Use a bar chart to rank categories. Use a line chart when labels are ordered — usually over time — and the story is rise, fall, or rate of change."
       }
     },
     {
@@ -115,7 +116,7 @@
       "name": "Decision rule?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask whether the X dimension is categorical (bar) or sequential/temporal (line)."
+        "text": "If connecting the points would invent a path that does not exist, use bars. If the path is the point, use a line."
       }
     },
     {
@@ -123,7 +124,7 @@
       "name": "Does VIA support both?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. VIA includes Bar and Line. Both export on the free tier."
+        "text": "Yes. Bar and Line both export on the free tier. The live browser maker is bar and pie only; Line is in the VIA iPhone app."
       }
     },
     {
@@ -154,18 +155,21 @@
 
       <section class="hero">
         <p class="eyebrow">Comparison</p>
-        <h1>Bar Chart vs Line Chart</h1>
-        <p class="lead">Use bars for discrete category comparison. Use lines when values are ordered—usually over time—and you care about direction and rate of change.</p>
+        <h1>Bar chart vs line chart — categories or change?</h1>
+        <p class="lead">Bars rank things next to each other. A line shows how one series moves through an ordered sequence, usually time.</p>
       </section>
 
-      <section class="section prose keyword-block">
-        <div class="section-head"><h2>Which chart type fits your data visualization?</h2></div>
-        <p>Choosing between a <strong>bar chart</strong> and a <strong>line chart</strong> is a common chart maker decision. Use the quick answer and table below, then open the matching free online tool or the VIA graph maker on iPhone.</p>
-      </section>
       <section class="section prose answer-block">
         <div class="section-head"><h2>Quick answer</h2></div>
-        <p class="quick-answer">Use bars for discrete category comparison. Use lines when values are ordered—usually over time—and you care about direction and rate of change.</p>
-        <p><strong>Decision rule:</strong> Ask whether the X dimension is categorical (bar) or sequential/temporal (line).</p>
+        <p class="quick-answer">Use a <strong>bar chart</strong> when the X labels are categories you want to rank (products, cities, survey options). Use a <strong>line chart</strong> when those labels are ordered — days, weeks, months — and the story is rise, fall, or rate of change.</p>
+        <p><strong>Decision rule:</strong> If connecting the points would invent a path that does not exist in the data, use bars. If the path is the point, use a line.</p>
+      </section>
+
+      <section class="section prose">
+        <div class="section-head"><h2>The X-axis test</h2></div>
+        <p>Most “bar vs line” confusion is not about vertical vs diagonal ink. It is about whether neighboring labels belong in a sequence.</p>
+        <p>Apples, bananas, and grapes are categories. Drawing a line from apples to bananas implies a journey that never happened. January, February, and March are a sequence. A line between those months is a fair model of change.</p>
+        <p>Homework prompts that say “bar graph vs line graph” are asking this same test. The pictures are the same encodings whether you say chart or graph — see <a href="../../learn/chart-vs-graph/">chart vs graph</a>.</p>
       </section>
 
       <section class="section">
@@ -173,27 +177,57 @@
         <div class="table-wrap">
           <table class="compare-table">
             <thead><tr><th>Job</th><th>Bar</th><th>Line</th></tr></thead>
-            <tbody><tr><td>Category ranking</td><td>Strong</td><td>Weak</td></tr><tr><td>Trend over time</td><td>Fair</td><td>Strong</td></tr><tr><td>Rate of change</td><td>Weak</td><td>Strong</td></tr><tr><td>Sparse categories</td><td>Strong</td><td>Can mislead if connected</td></tr></tbody>
+            <tbody>
+              <tr><td>Rank categories</td><td>Strong</td><td>Misleading if you connect them</td></tr>
+              <tr><td>Change over time</td><td>Readable, weaker slope</td><td>Strong</td></tr>
+              <tr><td>Rate of change</td><td>Hard to see</td><td>Strong</td></tr>
+              <tr><td>Few unordered labels</td><td>Strong</td><td>Avoid</td></tr>
+              <tr><td>VIA</td><td>Bar + live browser maker</td><td>Line in the iPhone app only</td></tr>
+            </tbody>
           </table>
         </div>
       </section>
 
       <section class="section prose">
         <div class="section-head"><h2>Definitions</h2></div>
-        <p><strong>Bar:</strong> A chart that encodes values as vertical bar lengths so categories can be compared by eye along a shared baseline.</p>
-        <p><strong>Line:</strong> A chart that connects ordered values with a line to emphasize change, direction, and rate over a sequence such as time.</p>
+        <p><strong>Bar chart:</strong> Values become bar lengths on a shared baseline so categories can be compared by eye. VIA also has H. Bar (horizontal) when labels are long.</p>
+        <p><strong>Line chart:</strong> Ordered values become points joined by a line so direction and slope are visible. VIA plots one series of points — not multiple overlapping series.</p>
+      </section>
+
+      <section class="section prose">
+        <div class="section-head"><h2>Where to make each one here</h2></div>
+        <p>This website’s live <strong>bar chart maker</strong> runs in the browser: enter labels and values, download a PNG, no signup. There is no live line tool in the browser. For a line chart on iPhone, open VIA and choose Line, then re-enter values — there is no automatic handoff from the web tool.</p>
+        <p>Both Bar and Line export on VIA’s free tier. Need the type decision before you draw? Use <a href="../../learn/choose-a-chart-type/">choose a chart type</a>.</p>
       </section>
 
       <section class="section">
         <div class="section-head"><h2>Common mistakes</h2></div>
         <div class="callouts">
-          <div class="callout">Truncated y-axis exaggeration</div><div class="callout">Sorting randomly when rank matters</div><div class="callout">Connecting unordered categories</div><div class="callout">Too many overlapping series</div>
+          <div class="callout">Connecting unordered categories with a line</div>
+          <div class="callout">Using bars for a time series when slope is the story</div>
+          <div class="callout">Truncating the value axis so gaps look huge</div>
+          <div class="callout">Expecting grouped multi-series — VIA uses one series</div>
         </div>
       </section>
 
       <section class="section faq" id="questions">
         <div class="section-head"><h2>FAQ</h2></div>
-        <details open><summary>Bar or Line?</summary><p>Use bars for discrete category comparison. Use lines when values are ordered—usually over time—and you care about direction and rate of change.</p></details><details><summary>Decision rule?</summary><p>Ask whether the X dimension is categorical (bar) or sequential/temporal (line).</p></details><details><summary>Does VIA support both?</summary><p>Yes. VIA includes Bar and Line. Both export on the free tier.</p></details><details><summary>Is there a live browser tool?</summary><p>This site’s live makers cover pie and bar only. Other types are built in the VIA iPhone app.</p></details>
+        <details open>
+          <summary>Bar chart or line chart?</summary>
+          <p>Bars to rank categories. Lines when labels are ordered in time (or another real sequence) and you care about direction and rate of change.</p>
+        </details>
+        <details>
+          <summary>Is a bar graph different from a bar chart?</summary>
+          <p>No. Same visual. Match the wording on the assignment if you have one.</p>
+        </details>
+        <details>
+          <summary>Does VIA support both?</summary>
+          <p>Yes. Bar and Line both export on the free tier. The live browser maker on this site is bar (and pie) only; Line is in the iPhone app.</p>
+        </details>
+        <details>
+          <summary>Can I make a line chart online here?</summary>
+          <p>No live line tool. Use VIA on iPhone, or compare categories with the free bar maker first.</p>
+        </details>
       </section>
 
       <section class="section">
@@ -220,7 +254,7 @@
       </section>
 
     </main>
-          <p class="author-note">Guide by <a href="https://apps.apple.com/us/developer/emil-svetlichnyy/id1875514099">Emil Svetlichnyy</a>, indie iOS developer of VIA. Updated 2026-08-03. Product claims verified against the ChartBuilder iOS codebase.</p>
+          <p class="author-note">Guide by <a href="https://apps.apple.com/us/developer/emil-svetlichnyy/id1875514099">Emil Svetlichnyy</a>, indie iOS developer of VIA. Updated 2026-08-15. Product claims verified against the ChartBuilder iOS codebase.</p>
     <footer class="site-footer">
       <a href="../../">← Home</a>
       <a href="https://apps.apple.com/us/app/via-chart-builder-graph-maker/id6763495152">App Store</a>

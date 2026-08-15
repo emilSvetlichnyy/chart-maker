@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "verifiedAt": "2026-08-03",
+  "verifiedAt": "2026-08-15",
   "sources": {
     "product": "../ChartBuilder",
     "models": "../ChartBuilder/ChartBuilder/Models/ChartModels.swift",

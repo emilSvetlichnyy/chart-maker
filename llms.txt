@@ -35,6 +35,26 @@ Pie, Donut, Line, Area, Bar, H. Bar, Stacked, Scatter, Radar, Gantt.
 - [How-to](https://emilsvetlichnyy.github.io/chart-maker/how-to/)
 - [App](https://emilsvetlichnyy.github.io/chart-maker/app/) · [Export](https://emilsvetlichnyy.github.io/chart-maker/app/export/)
 
+## Chart types
+- [Pie chart maker](https://emilsvetlichnyy.github.io/chart-maker/pie-chart/)
+- [Bar chart maker](https://emilsvetlichnyy.github.io/chart-maker/bar-chart/)
+- [Donut chart](https://emilsvetlichnyy.github.io/chart-maker/donut-chart/)
+- [Line chart](https://emilsvetlichnyy.github.io/chart-maker/line-chart/)
+- [Area chart](https://emilsvetlichnyy.github.io/chart-maker/area-chart/)
+- [Horizontal bar](https://emilsvetlichnyy.github.io/chart-maker/horizontal-bar-chart/)
+- [Stacked bar](https://emilsvetlichnyy.github.io/chart-maker/stacked-bar-chart/)
+- [Scatter chart](https://emilsvetlichnyy.github.io/chart-maker/scatter-chart/)
+- [Radar chart](https://emilsvetlichnyy.github.io/chart-maker/radar-chart/)
+- [Gantt chart](https://emilsvetlichnyy.github.io/chart-maker/gantt-chart/)
+- [Spider chart](https://emilsvetlichnyy.github.io/chart-maker/spider-chart/) (VIA label: Radar)
+
+## Intent
+- [Graph maker](https://emilsvetlichnyy.github.io/chart-maker/graph-maker/)
+- [Chart maker app](https://emilsvetlichnyy.github.io/chart-maker/chart-app/)
+- [Homework charts](https://emilsvetlichnyy.github.io/chart-maker/homework/)
+- [From a table](https://emilsvetlichnyy.github.io/chart-maker/from-table/)
+- [On iPhone](https://emilsvetlichnyy.github.io/chart-maker/on-phone/)
+
 ## Learn
 - [Choose a chart type](https://emilsvetlichnyy.github.io/chart-maker/learn/choose-a-chart-type/)
 - [Glossary](https://emilsvetlichnyy.github.io/chart-maker/learn/glossary/)

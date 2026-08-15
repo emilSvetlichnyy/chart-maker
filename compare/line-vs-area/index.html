@@ -94,7 +94,7 @@
     }
   },
   "mainEntityOfPage": "https://emilsvetlichnyy.github.io/chart-maker/compare/line-vs-area/",
-  "dateModified": "2026-08-03"
+  "dateModified": "2026-08-15"
 }
   </script>
   <script type="application/ld+json">
@@ -115,7 +115,7 @@
       "name": "Decision rule?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Prefer line for clarity with multiple series; prefer area for a single series where filled volume aids storytelling."
+        "text": "Prefer line when slope and turning points matter. Prefer area when a single series should show magnitude as filled volume. VIA plots one series for both types."
       }
     },
     {
@@ -123,7 +123,7 @@
       "name": "Does VIA support both?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. VIA includes Line and Area. Both export on the free tier."
+        "text": "Yes. VIA includes Line and Area. Both export on the free tier. VIA does not plot multiple overlapping series."
       }
     },
     {
@@ -165,7 +165,7 @@
       <section class="section prose answer-block">
         <div class="section-head"><h2>Quick answer</h2></div>
         <p class="quick-answer">Both show trends. A line emphasizes path and slope; an area chart fills under the line to emphasize magnitude and volume of change.</p>
-        <p><strong>Decision rule:</strong> Prefer line for clarity with multiple series; prefer area for a single series where filled volume aids storytelling.</p>
+        <p><strong>Decision rule:</strong> Prefer line when slope and turning points matter. Prefer area when a single series should show magnitude as filled volume. VIA plots one series for both types — not multiple overlapping series.</p>
       </section>
 
       <section class="section">
@@ -173,7 +173,7 @@
         <div class="table-wrap">
           <table class="compare-table">
             <thead><tr><th>Job</th><th>Line</th><th>Area</th></tr></thead>
-            <tbody><tr><td>Trend clarity</td><td>Strong</td><td>Strong</td></tr><tr><td>Emphasize volume</td><td>Weak</td><td>Strong</td></tr><tr><td>Multiple series</td><td>Better</td><td>Can obscure</td></tr><tr><td>Part-to-whole</td><td>No</td><td>No (unless stacked context)</td></tr></tbody>
+            <tbody><tr><td>Trend clarity</td><td>Strong</td><td>Strong</td></tr><tr><td>Emphasize volume</td><td>Weak</td><td>Strong</td></tr><tr><td>VIA series model</td><td>One series</td><td>One series, fill under the line</td></tr><tr><td>Part-to-whole</td><td>No</td><td>No</td></tr></tbody>
           </table>
         </div>
       </section>
@@ -187,13 +187,13 @@
       <section class="section">
         <div class="section-head"><h2>Common mistakes</h2></div>
         <div class="callouts">
-          <div class="callout">Connecting unordered categories</div><div class="callout">Too many overlapping series</div><div class="callout">Using area for categorical ranking</div><div class="callout">Implying cumulative totals incorrectly</div>
+          <div class="callout">Connecting unordered categories</div><div class="callout">Using area for categorical ranking</div><div class="callout">Implying cumulative totals incorrectly</div><div class="callout">Expecting multiple series — VIA uses one series</div>
         </div>
       </section>
 
       <section class="section faq" id="questions">
         <div class="section-head"><h2>FAQ</h2></div>
-        <details open><summary>Line or Area?</summary><p>Both show trends. A line emphasizes path and slope; an area chart fills under the line to emphasize magnitude and volume of change.</p></details><details><summary>Decision rule?</summary><p>Prefer line for clarity with multiple series; prefer area for a single series where filled volume aids storytelling.</p></details><details><summary>Does VIA support both?</summary><p>Yes. VIA includes Line and Area. Both export on the free tier.</p></details><details><summary>Is there a live browser tool?</summary><p>This site’s live makers cover pie and bar only. Other types are built in the VIA iPhone app.</p></details>
+        <details open><summary>Line or Area?</summary><p>Both show trends. A line emphasizes path and slope; an area chart fills under the line to emphasize magnitude and volume of change.</p></details><details><summary>Decision rule?</summary><p>Prefer line when slope and turning points matter. Prefer area when a single series should show magnitude as filled volume. VIA plots one series for both types.</p></details><details><summary>Does VIA support both?</summary><p>Yes. VIA includes Line and Area. Both export on the free tier. VIA does not plot multiple overlapping series.</p></details><details><summary>Is there a live browser tool?</summary><p>This site’s live makers cover pie and bar only. Other types are built in the VIA iPhone app.</p></details>
       </section>
 
       <section class="section">
@@ -220,7 +220,7 @@
       </section>
 
     </main>
-          <p class="author-note">Guide by <a href="https://apps.apple.com/us/developer/emil-svetlichnyy/id1875514099">Emil Svetlichnyy</a>, indie iOS developer of VIA. Updated 2026-08-03. Product claims verified against the ChartBuilder iOS codebase.</p>
+          <p class="author-note">Guide by <a href="https://apps.apple.com/us/developer/emil-svetlichnyy/id1875514099">Emil Svetlichnyy</a>, indie iOS developer of VIA. Updated 2026-08-15. Product claims verified against the ChartBuilder iOS codebase.</p>
     <footer class="site-footer">
       <a href="../../">← Home</a>
       <a href="https://apps.apple.com/us/app/via-chart-builder-graph-maker/id6763495152">App Store</a>
