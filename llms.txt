@@ -60,6 +60,9 @@ Pie, Donut, Line, Area, Bar, H. Bar, Stacked, Scatter, Radar, Gantt.
 - [Glossary](https://emilsvetlichnyy.github.io/chart-maker/learn/glossary/)
 - [Common mistakes](https://emilsvetlichnyy.github.io/chart-maker/learn/common-chart-mistakes/)
 - [Chart vs graph](https://emilsvetlichnyy.github.io/chart-maker/learn/chart-vs-graph/)
+- [What is a scatter plot](https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-scatter-plot/)
+- [What is a line graph](https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-line-graph/)
+- [What is a Gantt chart](https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-gantt-chart/)
 
 ## Comparisons
 - [Pie Chart vs Bar Chart](https://emilsvetlichnyy.github.io/chart-maker/compare/pie-vs-bar/)

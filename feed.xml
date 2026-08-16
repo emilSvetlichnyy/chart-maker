@@ -75,5 +75,26 @@
       <description>Terminology guide</description>
       <pubDate>Sat, 15 Aug 2026 12:00:00 GMT</pubDate>
     </item>
+    <item>
+      <title>What is a scatter plot</title>
+      <link>https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-scatter-plot/</link>
+      <guid>https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-scatter-plot/</guid>
+      <description>Scatter plot definition, homework example, and correlation patterns. Same visual as a scatter chart.</description>
+      <pubDate>Sun, 16 Aug 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What is a line graph</title>
+      <link>https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-line-graph/</link>
+      <guid>https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-line-graph/</guid>
+      <description>Line graph definition and example. Same visual as a line chart. VIA plots one series.</description>
+      <pubDate>Sun, 16 Aug 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What is a Gantt chart</title>
+      <link>https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-gantt-chart/</link>
+      <guid>https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-gantt-chart/</guid>
+      <description>Gantt chart definition and a school-project example. VIA is Task/Start/End, not Excel Project.</description>
+      <pubDate>Sun, 16 Aug 2026 12:00:00 GMT</pubDate>
+    </item>
   </channel>
 </rss>
