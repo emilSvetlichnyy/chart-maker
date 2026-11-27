@@ -18,8 +18,8 @@
     "appStoreUrl": "https://apps.apple.com/us/app/via-chart-builder-graph-maker/id6763495152",
     "developer": "Emil Svetlichnyy",
     "developerUrl": "https://apps.apple.com/us/developer/emil-svetlichnyy/id1875514099",
-    "privacyUrl": "https://emilsvetlichnyy.github.io/chartBuilderPrivacy/",
-    "siteBase": "https://emilsvetlichnyy.github.io/chart-maker"
+    "privacyUrl": "https://emilsvetlichnyy.app/chartBuilderPrivacy/",
+    "siteBase": "https://emilsvetlichnyy.app/chart-maker"
   },
   "capabilities": {
     "exportFormats": ["PNG", "JPEG", "PDF"],

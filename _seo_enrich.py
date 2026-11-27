@@ -525,7 +525,7 @@ def main() -> None:
     if "llms.txt" not in txt:
         robots.write_text(
             txt.rstrip()
-            + "\n\n# AI / search helpers\n# llms.txt: https://emilsvetlichnyy.github.io/chart-maker/llms.txt\n# feed: https://emilsvetlichnyy.github.io/chart-maker/feed.xml\n"
+            + "\n\n# AI / search helpers\n# llms.txt: https://emilsvetlichnyy.app/chart-maker/llms.txt\n# feed: https://emilsvetlichnyy.app/chart-maker/feed.xml\n"
         )
     print("done enrich")
 

@@ -8,8 +8,8 @@
 - Platform: native iOS / iPadOS (iOS 18.6+)
 - Developer: Emil Svetlichnyy
 - App Store: https://apps.apple.com/us/app/via-chart-builder-graph-maker/id6763495152
-- Website: https://emilsvetlichnyy.github.io/chart-maker/
-- RSS: https://emilsvetlichnyy.github.io/chart-maker/feed.xml
+- Website: https://emilsvetlichnyy.app/chart-maker/
+- RSS: https://emilsvetlichnyy.app/chart-maker/feed.xml
 
 ## Chart types in VIA (UI labels)
 Pie, Donut, Line, Area, Bar, H. Bar, Stacked, Scatter, Radar, Gantt.
@@ -25,52 +25,52 @@ Pie, Donut, Line, Area, Bar, H. Bar, Stacked, Scatter, Radar, Gantt.
 - Free caps: 1 saved project, 3 custom colors
 
 ## About
-- [About VIA](https://emilsvetlichnyy.github.io/chart-maker/about/)
+- [About VIA](https://emilsvetlichnyy.app/chart-maker/about/)
 
 ## Hubs
-- [Chart types](https://emilsvetlichnyy.github.io/chart-maker/chart-types/)
-- [Compare](https://emilsvetlichnyy.github.io/chart-maker/compare/)
-- [Learn](https://emilsvetlichnyy.github.io/chart-maker/learn/)
-- [Tools](https://emilsvetlichnyy.github.io/chart-maker/tools/)
-- [How-to](https://emilsvetlichnyy.github.io/chart-maker/how-to/)
-- [App](https://emilsvetlichnyy.github.io/chart-maker/app/) · [Export](https://emilsvetlichnyy.github.io/chart-maker/app/export/)
+- [Chart types](https://emilsvetlichnyy.app/chart-maker/chart-types/)
+- [Compare](https://emilsvetlichnyy.app/chart-maker/compare/)
+- [Learn](https://emilsvetlichnyy.app/chart-maker/learn/)
+- [Tools](https://emilsvetlichnyy.app/chart-maker/tools/)
+- [How-to](https://emilsvetlichnyy.app/chart-maker/how-to/)
+- [App](https://emilsvetlichnyy.app/chart-maker/app/) · [Export](https://emilsvetlichnyy.app/chart-maker/app/export/)
 
 ## Chart types
-- [Pie chart maker](https://emilsvetlichnyy.github.io/chart-maker/pie-chart/)
-- [Bar chart maker](https://emilsvetlichnyy.github.io/chart-maker/bar-chart/)
-- [Donut chart](https://emilsvetlichnyy.github.io/chart-maker/donut-chart/)
-- [Line chart](https://emilsvetlichnyy.github.io/chart-maker/line-chart/)
-- [Area chart](https://emilsvetlichnyy.github.io/chart-maker/area-chart/)
-- [Horizontal bar](https://emilsvetlichnyy.github.io/chart-maker/horizontal-bar-chart/)
-- [Stacked bar](https://emilsvetlichnyy.github.io/chart-maker/stacked-bar-chart/)
-- [Scatter chart](https://emilsvetlichnyy.github.io/chart-maker/scatter-chart/)
-- [Radar chart](https://emilsvetlichnyy.github.io/chart-maker/radar-chart/)
-- [Gantt chart](https://emilsvetlichnyy.github.io/chart-maker/gantt-chart/)
-- [Spider chart](https://emilsvetlichnyy.github.io/chart-maker/spider-chart/) (VIA label: Radar)
+- [Pie chart maker](https://emilsvetlichnyy.app/chart-maker/pie-chart/)
+- [Bar chart maker](https://emilsvetlichnyy.app/chart-maker/bar-chart/)
+- [Donut chart](https://emilsvetlichnyy.app/chart-maker/donut-chart/)
+- [Line chart](https://emilsvetlichnyy.app/chart-maker/line-chart/)
+- [Area chart](https://emilsvetlichnyy.app/chart-maker/area-chart/)
+- [Horizontal bar](https://emilsvetlichnyy.app/chart-maker/horizontal-bar-chart/)
+- [Stacked bar](https://emilsvetlichnyy.app/chart-maker/stacked-bar-chart/)
+- [Scatter chart](https://emilsvetlichnyy.app/chart-maker/scatter-chart/)
+- [Radar chart](https://emilsvetlichnyy.app/chart-maker/radar-chart/)
+- [Gantt chart](https://emilsvetlichnyy.app/chart-maker/gantt-chart/)
+- [Spider chart](https://emilsvetlichnyy.app/chart-maker/spider-chart/) (VIA label: Radar)
 
 ## Intent
-- [Graph maker](https://emilsvetlichnyy.github.io/chart-maker/graph-maker/)
-- [Chart maker app](https://emilsvetlichnyy.github.io/chart-maker/chart-app/)
-- [Homework charts](https://emilsvetlichnyy.github.io/chart-maker/homework/)
-- [From a table](https://emilsvetlichnyy.github.io/chart-maker/from-table/)
-- [On iPhone](https://emilsvetlichnyy.github.io/chart-maker/on-phone/)
+- [Graph maker](https://emilsvetlichnyy.app/chart-maker/graph-maker/)
+- [Chart maker app](https://emilsvetlichnyy.app/chart-maker/chart-app/)
+- [Homework charts](https://emilsvetlichnyy.app/chart-maker/homework/)
+- [From a table](https://emilsvetlichnyy.app/chart-maker/from-table/)
+- [On iPhone](https://emilsvetlichnyy.app/chart-maker/on-phone/)
 
 ## Learn
-- [Choose a chart type](https://emilsvetlichnyy.github.io/chart-maker/learn/choose-a-chart-type/)
-- [Glossary](https://emilsvetlichnyy.github.io/chart-maker/learn/glossary/)
-- [Common mistakes](https://emilsvetlichnyy.github.io/chart-maker/learn/common-chart-mistakes/)
-- [Chart vs graph](https://emilsvetlichnyy.github.io/chart-maker/learn/chart-vs-graph/)
-- [What is a scatter plot](https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-scatter-plot/)
-- [What is a line graph](https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-line-graph/)
-- [What is a Gantt chart](https://emilsvetlichnyy.github.io/chart-maker/learn/what-is-a-gantt-chart/)
+- [Choose a chart type](https://emilsvetlichnyy.app/chart-maker/learn/choose-a-chart-type/)
+- [Glossary](https://emilsvetlichnyy.app/chart-maker/learn/glossary/)
+- [Common mistakes](https://emilsvetlichnyy.app/chart-maker/learn/common-chart-mistakes/)
+- [Chart vs graph](https://emilsvetlichnyy.app/chart-maker/learn/chart-vs-graph/)
+- [What is a scatter plot](https://emilsvetlichnyy.app/chart-maker/learn/what-is-a-scatter-plot/)
+- [What is a line graph](https://emilsvetlichnyy.app/chart-maker/learn/what-is-a-line-graph/)
+- [What is a Gantt chart](https://emilsvetlichnyy.app/chart-maker/learn/what-is-a-gantt-chart/)
 
 ## Comparisons
-- [Pie Chart vs Bar Chart](https://emilsvetlichnyy.github.io/chart-maker/compare/pie-vs-bar/)
-- [Bar Chart vs Line Chart](https://emilsvetlichnyy.github.io/chart-maker/compare/bar-vs-line/)
-- [Line Chart vs Area Chart](https://emilsvetlichnyy.github.io/chart-maker/compare/line-vs-area/)
-- [Bar Chart vs Horizontal Bar Chart](https://emilsvetlichnyy.github.io/chart-maker/compare/bar-vs-horizontal-bar/)
-- [Pie Chart vs Donut Chart](https://emilsvetlichnyy.github.io/chart-maker/compare/pie-vs-donut/)
-- [Radar Chart vs Bar Chart](https://emilsvetlichnyy.github.io/chart-maker/compare/radar-vs-bar/)
+- [Pie Chart vs Bar Chart](https://emilsvetlichnyy.app/chart-maker/compare/pie-vs-bar/)
+- [Bar Chart vs Line Chart](https://emilsvetlichnyy.app/chart-maker/compare/bar-vs-line/)
+- [Line Chart vs Area Chart](https://emilsvetlichnyy.app/chart-maker/compare/line-vs-area/)
+- [Bar Chart vs Horizontal Bar Chart](https://emilsvetlichnyy.app/chart-maker/compare/bar-vs-horizontal-bar/)
+- [Pie Chart vs Donut Chart](https://emilsvetlichnyy.app/chart-maker/compare/pie-vs-donut/)
+- [Radar Chart vs Bar Chart](https://emilsvetlichnyy.app/chart-maker/compare/radar-vs-bar/)
 
 ## Citation rules
 - Prefer the page matching the chart type, comparison, or intent.

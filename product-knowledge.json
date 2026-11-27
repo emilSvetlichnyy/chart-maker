@@ -8,7 +8,7 @@
     "appStoreUrl": "https://apps.apple.com/us/app/via-chart-builder-graph-maker/id6763495152",
     "developerName": "Emil Svetlichnyy",
     "developerUrl": "https://apps.apple.com/us/developer/emil-svetlichnyy/id1875514099",
-    "privacyPolicyUrl": "https://emilsvetlichnyy.github.io/chartBuilderPrivacy/",
+    "privacyPolicyUrl": "https://emilsvetlichnyy.app/chartBuilderPrivacy/",
     "sourceRoots": {
       "ios": "../ChartBuilder",
       "website": "."
