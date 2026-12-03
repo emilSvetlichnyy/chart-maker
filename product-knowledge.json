@@ -4,7 +4,7 @@
     "alternateNames": ["VIA Chart Builder", "VIA Graph Maker", "ChartBuilder"],
     "bundleId": "com.emilsvetlichnyi.via",
     "platforms": ["iPhone", "iPad"],
-    "minimumOS": "iOS 18.6",
+    "minimumOS": "iOS 17.0",
     "appStoreUrl": "https://apps.apple.com/us/app/via-chart-builder-graph-maker/id6763495152",
     "developerName": "Emil Svetlichnyy",
     "developerUrl": "https://apps.apple.com/us/developer/emil-svetlichnyy/id1875514099",
@@ -149,7 +149,7 @@
       "manual axis ranges",
       "fonts",
       "multiple independent series",
-      "CSV/Excel import",
+      ".xlsx file import",
       "cloud sync",
       "accounts"
     ],
@@ -161,7 +161,7 @@
     "storage": "UserDefaults JSON local projects",
     "cloud": false,
     "accounts": false,
-    "importFormats": [],
+    "importFormats": ["pasted cells (Pro)", "CSV/TSV (Pro)", "photo of a table, on-device (Pro)"],
     "sources": ["ChartBuilder/ChartBuilder/Core/Storage/StorageManager.swift"]
   },
   "premium": {
@@ -184,7 +184,7 @@
   "knowledgeGraph": "knowledge-graph.json",
   "claimsPolicy": {
     "neverClaim": [
-      "Excel/CSV import",
+      ".xlsx file import",
       "browser-to-app data handoff",
       "automatic continue editing of the same chart across web and app",
       "spider as a VIA UI label",
@@ -194,6 +194,7 @@
     "accurateWorkflows": [
       "Type values manually in the browser pie/bar tools",
       "Re-enter values manually in VIA on iPhone for app chart types",
+      "With VIA Pro paste cells, open CSV/TSV, or scan a photo of a table (not Gantt)",
       "Export PNG/JPEG/PDF from VIA share sheet"
     ]
   }

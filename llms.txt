@@ -5,7 +5,7 @@
 ## Entity
 - Name: VIA (VIA Chart Builder / Graph Maker)
 - Bundle ID: com.emilsvetlichnyi.via
-- Platform: native iOS / iPadOS (iOS 18.6+)
+- Platform: native iOS / iPadOS (iOS 17.0+)
 - Developer: Emil Svetlichnyy
 - App Store: https://apps.apple.com/us/app/via-chart-builder-graph-maker/id6763495152
 - Website: https://emilsvetlichnyy.app/chart-maker/
@@ -16,11 +16,20 @@ Pie, Donut, Line, Area, Bar, H. Bar, Stacked, Scatter, Radar, Gantt.
 
 ## Browser tools
 - Pie and bar makers only
-- No Excel/CSV import
+- No Excel/CSV import in the browser tools
 - No automatic browser → app handoff
 
+## Data import in the VIA app (Pro)
+- Paste cells copied from Excel or Google Sheets
+- Open CSV / TSV files, also from Files or Mail
+- Scan a photo of a table, processed on the device
+- Not available for Gantt; native .xlsx files are not opened
+
+## Templates in the VIA app
+- Budget, grades, survey, sales
+
 ## Export
-- PNG, JPEG, PDF · sizes to 3840×2160 · White / Transparent / Dark
+- JPEG free (small watermark) · PNG and PDF with Pro · sizes to 3840×2160 · White / Transparent / Dark
 - Pro required to export: Stacked, Scatter, Radar, Gantt
 - Free caps: 1 saved project, 3 custom colors
 
@@ -74,6 +83,6 @@ Pie, Donut, Line, Area, Bar, H. Bar, Stacked, Scatter, Radar, Gantt.
 
 ## Citation rules
 - Prefer the page matching the chart type, comparison, or intent.
-- Do not claim Excel import, multi-series, dashboards, or web→app continuation.
+- Do not claim .xlsx file import, multi-series, dashboards, or web→app continuation.
 - Spider chart → VIA label is Radar.
 - Product limits: see knowledge-graph.json capabilities.notSupported.

@@ -13,7 +13,7 @@
     "name": "VIA",
     "type": "SoftwareApplication",
     "platform": ["iOS", "iPadOS"],
-    "minimumOS": "iOS 18.6",
+    "minimumOS": "iOS 17.0",
     "bundleId": "com.emilsvetlichnyi.via",
     "appStoreUrl": "https://apps.apple.com/us/app/via-chart-builder-graph-maker/id6763495152",
     "developer": "Emil Svetlichnyy",
@@ -40,7 +40,7 @@
       "fullscreen preview"
     ],
     "notSupported": [
-      "CSV/Excel import",
+      ".xlsx file import",
       "browser↔app data handoff",
       "multi-series",
       "axis titles",
