@@ -63,6 +63,15 @@ Pie, Donut, Line, Area, Bar, H. Bar, Stacked, Scatter, Radar, Gantt.
 - [Homework charts](https://emilsvetlichnyy.app/chart-maker/homework/)
 - [From a table](https://emilsvetlichnyy.app/chart-maker/from-table/)
 - [On iPhone](https://emilsvetlichnyy.app/chart-maker/on-phone/)
+- [Photo to chart](https://emilsvetlichnyy.app/chart-maker/photo-to-chart/)
+- [Foto zu Diagramm](https://emilsvetlichnyy.app/chart-maker/de/foto-zu-diagramm/)
+- [Photo en graphique](https://emilsvetlichnyy.app/chart-maker/fr/photo-en-graphique/)
+- [CSV to chart](https://emilsvetlichnyy.app/chart-maker/csv-to-chart/)
+- [CSV zu Diagramm](https://emilsvetlichnyy.app/chart-maker/de/csv-diagramm/)
+- [CSV en graphique](https://emilsvetlichnyy.app/chart-maker/fr/csv-en-graphique/)
+- [Chart templates](https://emilsvetlichnyy.app/chart-maker/chart-templates/)
+- [Diagramm-Vorlagen](https://emilsvetlichnyy.app/chart-maker/de/diagramm-vorlagen/)
+- [Modèles de graphiques](https://emilsvetlichnyy.app/chart-maker/fr/modeles-de-graphiques/)
 
 ## Learn
 - [Choose a chart type](https://emilsvetlichnyy.app/chart-maker/learn/choose-a-chart-type/)
